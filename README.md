@@ -30,7 +30,7 @@ A sleek, fully responsive IMDB-inspired movie platform built with **React**, **V
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Jils31/IMDB-clone.git
+git clone https://github.com/AbhiGandhi02/IMDB-Clone.git
 cd IMDB-clone
 ```
 
